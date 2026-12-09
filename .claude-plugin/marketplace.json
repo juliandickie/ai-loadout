@@ -591,6 +591,35 @@
       ]
     },
     {
+      "name": "video-scripts",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/juliandickie/video-scripts-plugin.git"
+      },
+      "description": "Plan, write and check short talking-to-camera videos that bring enquiries, for professionals and service businesses. Builds a brief once, matches each video to how ready the viewer is, scores the script on a drawing, and writes the filming brief. Applies AHPRA's advertising rules for Australian registered health practitioners and Queensland's rules for real estate agents.",
+      "author": {
+        "name": "Julian Dickie",
+        "email": "julian@promarketing.co",
+        "url": "https://github.com/juliandickie"
+      },
+      "homepage": "https://github.com/juliandickie/video-scripts-plugin",
+      "repository": "https://github.com/juliandickie/video-scripts-plugin",
+      "license": "MIT",
+      "category": "content-creation",
+      "keywords": [
+        "video",
+        "scripts",
+        "reels",
+        "tiktok",
+        "youtube-shorts",
+        "talking-head",
+        "content",
+        "marketing",
+        "ahpra",
+        "real-estate"
+      ]
+    },
+    {
       "name": "caveman",
       "source": {
         "source": "url",
