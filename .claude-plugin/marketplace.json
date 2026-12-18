@@ -591,19 +591,19 @@
       ]
     },
     {
-      "name": "video-scripts",
+      "name": "views-to-visits",
       "source": {
         "source": "url",
-        "url": "https://github.com/juliandickie/video-scripts-plugin.git"
+        "url": "https://github.com/juliandickie/views-to-visits.git"
       },
-      "description": "Plan, write and check short talking-to-camera videos that bring enquiries, for professionals and service businesses. Builds a brief once, matches each video to how ready the viewer is, scores the script on a drawing, and writes the filming brief. Applies AHPRA's advertising rules for Australian registered health practitioners and Queensland's rules for real estate agents.",
+      "description": "Short videos that turn people who watch into people who book. Plans, writes and checks talking-to-camera videos for professionals and service businesses. It builds a brief once, matches each video to how ready the viewer is, scores the script on a drawing and writes the filming brief. Applies AHPRA's advertising rules for Australian registered health practitioners and Queensland's rules for real estate agents.",
       "author": {
         "name": "Julian Dickie",
         "email": "julian@promarketing.co",
         "url": "https://github.com/juliandickie"
       },
-      "homepage": "https://github.com/juliandickie/video-scripts-plugin",
-      "repository": "https://github.com/juliandickie/video-scripts-plugin",
+      "homepage": "https://github.com/juliandickie/views-to-visits",
+      "repository": "https://github.com/juliandickie/views-to-visits",
       "license": "MIT",
       "category": "content-creation",
       "keywords": [
