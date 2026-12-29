@@ -645,6 +645,30 @@
       ]
     },
     {
+      "name": "justcall",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/juliandickie/justcall-plugin.git"
+      },
+      "description": "Run a JustCall phone system under your own API key - find who is still waiting for a reply, save a call with its recording and transcript, report on calls and texts, load leads into a Sales Dialer campaign without anyone on a do-not-call list, and reach every API endpoint. Everything that sends, changes or deletes shows a preview until you say yes. Supports several JustCall accounts.",
+      "author": {
+        "name": "Julian Dickie",
+        "url": "https://github.com/juliandickie"
+      },
+      "homepage": "https://github.com/juliandickie/justcall-plugin",
+      "repository": "https://github.com/juliandickie/justcall-plugin",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "justcall",
+        "phone",
+        "sms",
+        "whatsapp",
+        "sales-dialer",
+        "call-recording"
+      ]
+    },
+    {
       "name": "caveman",
       "source": {
         "source": "url",
