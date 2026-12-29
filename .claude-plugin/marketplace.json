@@ -620,6 +620,31 @@
       ]
     },
     {
+      "name": "nextsmartship",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/juliandickie/nextsmartship-plugin.git"
+      },
+      "description": "Run NextSmartShip fulfillment under your own API credentials - ship orders from a CSV with live quotes and duplicate protection, and reach every Open API endpoint for orders, products, stock, warehouses, tracking, fees, billing and webhooks. Every change is a dry run until you say yes. Supports several NextSmartShip accounts.",
+      "author": {
+        "name": "Julian Dickie",
+        "url": "https://github.com/juliandickie"
+      },
+      "homepage": "https://github.com/juliandickie/nextsmartship-plugin",
+      "repository": "https://github.com/juliandickie/nextsmartship-plugin",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "nextsmartship",
+        "fulfillment",
+        "3pl",
+        "shipping",
+        "ecommerce",
+        "orders",
+        "tracking"
+      ]
+    },
+    {
       "name": "caveman",
       "source": {
         "source": "url",
